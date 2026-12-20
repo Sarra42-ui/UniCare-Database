@@ -1,0 +1,34 @@
+3.12.16 3.55.0
+departments 4
+roles 7
+buildings 2
+rooms 4
+users 6
+students 3
+staff 3
+report_categories 5
+report_statuses 8
+reports 4
+4 4 
+5 3 
+6 8 [('Submitted', 1), ('Under Review', 1), ('More Information Needed', 0), ('Assigned', 0), ('In Progress', 1), ('Referred', 0), ('Resolved', 1), ('Closed', 0)]
+7 5 [('Cleanliness and Hygiene', 1), ('Dormitory Regulations and Conduct', 1), ('Maintenance and Repair', 1), ('Roommate and Shared-Living Issues', 1), ('General Dormitory Issues', 0)]
+8 3 
+CHECK constraint failed: chk_rooms_capacity
+FOREIGN KEY constraint failed
+UNIQUE constraint failed: reports.reference_no
+CHECK constraint failed: chk_reports_resolved_time
+sensitive category
+sensitive category
+10000 False [(4, 0, 216, 'SCAN workload'), (18, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')]
+median us 276.895
+10000 True [(4, 0, 56, 'SEARCH workload USING COVERING INDEX history (student=?)')]
+median us 6.3
+50000 False [(4, 0, 216, 'SCAN workload'), (18, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')]
+median us 1314.865
+50000 True [(4, 0, 56, 'SEARCH workload USING COVERING INDEX history (student=?)')]
+median us 6.299
+100000 False [(4, 0, 216, 'SCAN workload'), (18, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')]
+median us 2672.973
+100000 True [(4, 0, 56, 'SEARCH workload USING COVERING INDEX history (student=?)')]
+median us 6.329
